@@ -1,0 +1,32 @@
+{
+	"name": "GloryCloud web search",
+	"nodes": [
+		{
+			"parameters": {},
+			"id": "4c1d5a2e-6b0f-4a51-9d6e-0d3f7c2b1a01",
+			"name": "When clicking 'Execute workflow'",
+			"type": "n8n-nodes-base.manualTrigger",
+			"typeVersion": 1,
+			"position": [0, 0]
+		},
+		{
+			"parameters": {
+				"operation": "webSearch",
+				"query": "n8n automation",
+				"maxResults": 10,
+				"language": "en"
+			},
+			"id": "4c1d5a2e-6b0f-4a51-9d6e-0d3f7c2b1a02",
+			"name": "GloryCloud",
+			"type": "n8n-nodes-glorycloud.gloryCloud",
+			"typeVersion": 1,
+			"position": [220, 0]
+		}
+	],
+	"connections": {
+		"When clicking 'Execute workflow'": {
+			"main": [[{ "node": "GloryCloud", "type": "main", "index": 0 }]]
+		}
+	},
+	"settings": {}
+}
