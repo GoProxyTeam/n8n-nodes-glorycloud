@@ -1,6 +1,6 @@
 # n8n-nodes-glorycloud
 
-This is an n8n community node. It lets you search Google web pages, images, shopping results, news and maps with the [GloryCloud](https://www.glorycloud.com) SERP API, and pass the results to the next steps of your workflow.
+This is an n8n community node. It lets you search Google web pages, images, shopping results, news and maps with the [GloryCloud](https://www.glorycloud.com/?link=86321f) SERP API, and pass the results to the next steps of your workflow.
 
 [n8n](https://n8n.io/) is a [fair-code licensed](https://docs.n8n.io/sustainable-use-license/) workflow automation platform.
 
@@ -32,7 +32,7 @@ Every operation also has **Query** (required), **Max Results**, **Language** and
 
 ## Credentials
 
-1. Sign up at [glorycloud.com](https://www.glorycloud.com). New accounts get $1 of free credit, enough for about 1,000 searches.
+1. Sign up at [glorycloud.com](https://www.glorycloud.com/register?link=86321f). New accounts get $1 of free credit, enough for about 1,000 searches.
 2. In the GloryCloud dashboard, open **Settings** and copy your API key.
 3. In n8n, create a **GloryCloud API** credential and paste the key into **API Key**. Leave **Base URL** as it is unless GloryCloud gives you another address.
 
