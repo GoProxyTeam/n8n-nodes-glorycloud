@@ -19,7 +19,7 @@
 	],
 	"author": {
 		"name": "GloryCloud",
-		"email": "support@glorycloud.com"
+		"email": "hello@glorycloud.com"
 	},
 	"scripts": {
 		"build": "n8n-node build",
